@@ -1,0 +1,17 @@
+{
+  "name": "health-t-site",
+  "version": "1.0.0",
+  "description": "Premium, minimalistische e-commerce website voor Health-T: functionele iced tea voor sporters.",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "health-t",
+    "e-commerce",
+    "landing-page"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
+

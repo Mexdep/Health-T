@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Health‑T Product | Functionele iced tea</title>
+  <meta name="description" content="Productpagina van Health‑T: functionele iced tea met magnesium, kalium en B‑vitamines. Bekijk ingrediënten, voedingswaarden en abonnement." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="product-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">H</span>
+        <span class="logo-text">Health‑T</span>
+      </a>
+      <nav class="main-nav" aria-label="Hoofd navigatie">
+        <a href="index.html#routine">Routine</a>
+        <a href="index.html#ingredients">Ingrediënten</a>
+        <a href="index.html#social-proof">Reviews</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="product.html" class="nav-cta">Shop</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open navigatie" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Above the fold product hero -->
+    <section class="section product-hero" id="purchase">
+      <div class="container split product-hero-inner">
+        <div class="product-media">
+          <div class="hero-bottle large">
+            <img
+              src="assets/health-t-bottle.png"
+              alt="Fles Health‑T Lemon functional iced tea"
+              class="hero-bottle-img"
+            />
+          </div>
+          <p class="product-tagline">Functionele iced tea voor sporters. Rustige smaak, heldere samenstelling.</p>
+        </div>
+        <div class="product-summary card">
+          <p class="pill subtle">Dagelijkse routine</p>
+          <h1>Health‑T Original</h1>
+          <p class="product-subtitle">
+            Dagelijkse iced tea met magnesium, kalium en B‑vitamines. Ontworpen voor sporters die
+            liever bouwen dan boosten.
+          </p>
+
+          <div class="purchase-options">
+            <div class="purchase-toggle" role="tablist" aria-label="Type aankoop">
+              <button class="toggle-option active" role="tab" aria-selected="true" data-target="subscription">
+                Abonnement
+              </button>
+              <button class="toggle-option" role="tab" aria-selected="false" data-target="one-time">
+                Losse flesjes
+              </button>
+              <button class="toggle-option" role="tab" aria-selected="false" data-target="tray">
+                Tray (6 flessen)
+              </button>
+            </div>
+
+            <div class="purchase-panel active" id="panel-subscription" data-type="subscription">
+              <p class="price">€49,99 <span>/ maand</span></p>
+              <ul class="bullet-list">
+                <li>31 flesjes per maand — één voor elke dag</li>
+                <li>Voordeliger dan losse flesjes of trays</li>
+                <li>Automatische levering, maandelijks opzegbaar</li>
+                <li>Ideaal voor wie van routine houdt</li>
+              </ul>
+              <button class="btn btn-primary full-width">Start abonnement</button>
+              <p class="hint">Je kunt later altijd overschakelen naar losse bestellingen.</p>
+            </div>
+
+            <div class="purchase-panel" id="panel-one-time" data-type="one-time">
+              <p class="price">€1,89 <span>/ fles</span></p>
+              <ul class="bullet-list">
+                <li>Bestel losse flesjes wanneer het jou uitkomt</li>
+                <li>Ideaal om Health‑T rustig uit te proberen</li>
+                <li>Je bepaalt zelf het aantal flesjes</li>
+              </ul>
+              <div class="quantity-row">
+                <span class="quantity-label">Aantal flesjes</span>
+                <div class="quantity-control" data-type="bottle" data-quantity="1">
+                  <button type="button" class="qty-btn" data-change="-1" aria-label="Minder flesjes">−</button>
+                  <span class="qty-value">1</span>
+                  <button type="button" class="qty-btn" data-change="1" aria-label="Meer flesjes">+</button>
+                </div>
+              </div>
+              <p class="total-line">
+                Totaal
+                <span class="total-amount" data-type="bottle">€1,89</span>
+              </p>
+              <button class="btn btn-primary full-width">Koop nu</button>
+              <p class="hint">Prijs per fles: €1,89. Bevalt het? Schakel later eenvoudig over naar een abonnement.</p>
+            </div>
+
+            <div class="purchase-panel" id="panel-tray" data-type="tray">
+              <p class="price">€10,99 <span>/ tray (6 flessen)</span></p>
+              <ul class="bullet-list">
+                <li>Trays van 6 flesjes voor een rustige voorraad</li>
+                <li>Handig om thuis of op kantoor neer te zetten</li>
+                <li>Prijs per fles ligt tussen abonnement en los</li>
+              </ul>
+              <div class="quantity-row">
+                <span class="quantity-label">Aantal trays</span>
+                <div class="quantity-control" data-type="tray" data-quantity="1">
+                  <button type="button" class="qty-btn" data-change="-1" aria-label="Minder trays">−</button>
+                  <span class="qty-value">1</span>
+                  <button type="button" class="qty-btn" data-change="1" aria-label="Meer trays">+</button>
+                </div>
+                <p class="quantity-note">Elke tray bevat 6 flesjes.</p>
+              </div>
+              <p class="total-line">
+                Totaal
+                <span class="total-amount" data-type="tray">€10,99</span>
+              </p>
+              <button class="btn btn-primary full-width">Koop nu</button>
+              <p class="hint">
+                Combineer gerust: gebruik trays als je ritme onregelmatiger is, of stap over
+                op een abonnement als je elke dag drinkt.
+              </p>
+            </div>
+          </div>
+
+          <div class="product-badges">
+            <span>Geen energiedrank</span>
+            <span>Geen poeders</span>
+            <span>Geen extreme claims</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key benefits -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Waarom Health‑T</p>
+          <h2>Korte, heldere voordelen.</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Dagelijkse hydratatie</h3>
+            <p>Een vast moment waarop je drinkt, zonder schreeuwerige smaken of kunstmatige highs.</p>
+          </article>
+          <article class="card">
+            <h3>Micronutriënten voor sporters</h3>
+            <p>Magnesium, kalium en B‑vitamines ondersteunen wat je elke dag van je lichaam vraagt.</p>
+          </article>
+          <article class="card">
+            <h3>Rustige, volwassen branding</h3>
+            <p>Geen fitness‑hype, maar een premium product dat past bij een volwassen leefstijl.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparante ingrediëntenlijst -->
+    <section class="section soft-bg" id="ingredients-detail">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Ingrediënten</p>
+          <h2>Transparant van etiket tot routine.</h2>
+          <p class="text-large">
+            Geen verborgen blends, geen moeilijke termen. Elke component heeft een plek en een rol.
+          </p>
+        </div>
+        <div>
+          <ul class="ingredients-list">
+            <li>
+              <span>Gebrouwen thee</span>
+              <span>Basis van de drank, voor een lichte en toegankelijke smaak.</span>
+            </li>
+            <li>
+              <span>Magnesium</span>
+              <span>Ondersteunt de normale werking van spieren en het behoud van een normale electrolytenbalans.</span>
+            </li>
+            <li>
+              <span>Kalium</span>
+              <span>Draagt bij aan de normale werking van spieren en het zenuwstelsel.</span>
+            </li>
+            <li>
+              <span>B‑vitamines</span>
+              <span>Ondersteunen het energiemetabolisme en helpen vermoeidheid te verminderen.</span>
+            </li>
+            <li>
+              <span>Natuurlijke aroma's</span>
+              <span>Voor een subtiele, niet‑schreeuwerige smaakbeleving.</span>
+            </li>
+          </ul>
+          <p class="disclaimer">
+            De exacte samenstelling en waarden vind je in de voedingswaardetabel hieronder en op het etiket.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voedingswaardetabel -->
+    <section class="section" id="nutrition">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Voedingswaarden</p>
+          <h2>Wat je drinkt, in cijfers.</h2>
+        </div>
+        <div class="nutrition-table-wrapper card">
+          <table class="nutrition-table">
+            <thead>
+              <tr>
+                <th>Voedingswaarde</th>
+                <th>Per 100 ml</th>
+                <th>Per portie (330 ml)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Energie</td>
+                <td>xx kJ / xx kcal</td>
+                <td>xx kJ / xx kcal</td>
+              </tr>
+              <tr>
+                <td>Vet</td>
+                <td>0 g</td>
+                <td>0 g</td>
+              </tr>
+              <tr>
+                <td>&nbsp;&nbsp;waarvan verzadigd</td>
+                <td>0 g</td>
+                <td>0 g</td>
+              </tr>
+              <tr>
+                <td>Koolhydraten</td>
+                <td>x g</td>
+                <td>x g</td>
+              </tr>
+              <tr>
+                <td>&nbsp;&nbsp;waarvan suikers</td>
+                <td>x g</td>
+                <td>x g</td>
+              </tr>
+              <tr>
+                <td>Eiwitten</td>
+                <td>0 g</td>
+                <td>0 g</td>
+              </tr>
+              <tr>
+                <td>Zout</td>
+                <td>x g</td>
+                <td>x g</td>
+              </tr>
+              <tr>
+                <td>Magnesium</td>
+                <td>x mg</td>
+                <td>x mg</td>
+              </tr>
+              <tr>
+                <td>Kalium</td>
+                <td>x mg</td>
+                <td>x mg</td>
+              </tr>
+              <tr>
+                <td>B‑vitamines</td>
+                <td>x mg</td>
+                <td>x mg</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="hint small">
+            De exacte waarden kun je invullen op basis van je definitieve receptuur en wettelijke richtlijnen.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Abonnement sectie (dieper) -->
+    <section class="section soft-bg" id="subscription">
+      <div class="container split subscription">
+        <div>
+          <p class="eyebrow">Abonnement</p>
+          <h2>Consistentie, automatisch geregeld.</h2>
+          <p class="text-large">
+            Je hoeft niet na te denken over bijbestellen. Elke maand staat er een nieuwe voorraad klaar,
+            zodat je routine niet onderbroken wordt.
+          </p>
+        </div>
+        <div class="subscription-card card">
+          <p class="pill subtle">Aanbevolen</p>
+          <h3>Maandabonnement Health‑T</h3>
+          <p class="price">€29,00 <span>/ maand</span></p>
+          <ul class="bullet-list">
+            <li>Automatische levering, op een vast moment</li>
+            <li>10% korting t.o.v. losse aankoop</li>
+            <li>Gemakkelijk pauzeren of wijzigen</li>
+            <li>Geschikt voor 1 glas per dag</li>
+          </ul>
+          <button class="btn btn-primary full-width">Start abonnement</button>
+          <p class="hint">
+            Je zit nergens levenslang aan vast. Discipline boven hype — ook in onze voorwaarden.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Korte FAQ specifiek voor product -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">FAQ</p>
+          <h2>Veelgestelde vragen over het product.</h2>
+        </div>
+        <div class="faq-list" role="list">
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Hoeveel glazen haal ik uit één doos?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Reken op ongeveer één maand bij één glas per dag. De exacte inhoud kun je aanpassen
+                op basis van je verpakkingseenheid.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Kan ik het combineren met andere supplementen?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                In een normale, gebalanceerde leefstijl is combineren vaak mogelijk. Twijfel je door medicatie
+                of een medische voorgeschiedenis? Overleg dan altijd met een arts of diëtist.
+              </p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Bevat Health‑T cafeïne?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Je kunt hier aangeven of en hoeveel cafeïne er aanwezig is. Kies een niveau dat past bij
+                een rustige, dagelijkse routine — niet bij een korte piek.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="logo footer-logo">
+          <span class="logo-mark">H</span>
+          <span class="logo-text">Health‑T</span>
+        </div>
+        <p class="footer-copy">
+          Geen hype. Geen extreme beloften. Een rustige, premium keuze voor sporters die elke dag op komen dagen.
+        </p>
+      </div>
+      <div class="footer-columns">
+        <div>
+          <h4>Product</h4>
+          <a href="product.html">Health‑T Original</a>
+          <a href="#subscription">Abonnement</a>
+        </div>
+        <div>
+          <h4>Meer</h4>
+          <a href="index.html#ingredients">Ingrediënten</a>
+          <a href="index.html#faq">Algemene FAQ</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Health‑T. Alle rechten voorbehouden.</p>
+    </div>
+  </footer>
+
+  <!-- T‑rex die onderaan in beeld loopt -->
+  <div id="trex" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
